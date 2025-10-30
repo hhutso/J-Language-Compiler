@@ -1,0 +1,3 @@
+grade: 19
+
+--program does not check if referenced ID in 'expression: ID' and 'assignment: ID....' has been declared before creating AST nodes

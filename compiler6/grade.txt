@@ -1,0 +1,5 @@
+grade: 29
+
+--Program does not handle symbol table scope deletion 
+--Writing to global array does not work properly under AST_ASSIGNMENT case for global array
+	--In parser.y,  change to ' node->child[0] = $3 and node->child[1] = $6' for the 'ID LBRACKET expression RBRACKET EQUALS expression SEMICOLON' rule

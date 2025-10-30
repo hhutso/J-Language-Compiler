@@ -1,0 +1,6 @@
+grade: 19
+
+--In the 'argument: expression' action block, print out the code for expression. This leaves the expression value in register %eax. Now, move %rax into the appropriate argument register:
+		Consider using: $$ = (char*) malloc(strlen($1)+64);
+        				sprintf($$, "%s\n\tmovq %%rax, %s\n", $1, argRegStr[argNum++]);
+--Reset argNum to 0 in 'funcall: call ...' action block and then increment  in 'argument: expression' and 'argument: string' to keep track of the correct argument register
